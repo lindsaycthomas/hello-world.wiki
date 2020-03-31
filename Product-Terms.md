@@ -1,5 +1,3 @@
-# Product Terms
-
 **Monitor** *Return Path Platform*. The section of Return Path Platform with small tiles for at-a-glance monitoring of deliverability and reputation metrics.
 
 **Trends** *Return Path Platform*.
