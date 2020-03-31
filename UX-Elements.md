@@ -15,7 +15,11 @@ Delete your custom weights? You cannot undo this action.
 **Error messages**
 
 *Avoid:*
-```Oops! You can't do that.```
+```
+Oops! You can't do that.
+```
 
 *Instead:*
-```There was an error. Please try again.```
+```
+There was an error. Please try again.
+```
