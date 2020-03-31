@@ -1,0 +1,1 @@
+**Dummy data** This language could be considered ableist. Instead, use *placeholder data*.
