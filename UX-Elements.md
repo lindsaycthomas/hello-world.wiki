@@ -1,12 +1,14 @@
 **Confirmation messages**
 
 *Avoid:*
-```Are you sure you want to delete?
+```
+Are you sure you want to delete?
 [Yes] [No]
 ```
 
 *Instead:*
-```Delete your custom weights? You cannot undo this action.
+```
+Delete your custom weights? You cannot undo this action.
 [No, keep my weights][Yes, delete my weights]
 ```
 
